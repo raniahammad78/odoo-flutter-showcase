@@ -50,3 +50,4 @@ A facilities maintenance company signs a 12-month contract with a client for mon
 
 ---
 📩 Interested in this module or something similar for your Odoo instance? Reach out — contact details on my profile.
+you can find this module in odoo app store : https://apps.odoo.com/apps/modules/18.0/company_visit_tracker
