@@ -36,3 +36,5 @@ A small team logs daily outgoing expenses (office supplies, travel) and occasion
 
 ---
 📩 Interested in this module or something similar for your Odoo instance? Reach out — contact details on my profile.
+
+You can find this module in odoo app store: https://apps.odoo.com/apps/modules/18.0/expenses
