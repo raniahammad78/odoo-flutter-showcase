@@ -34,3 +34,5 @@ A company selling annual software licenses uses this module to make sure no lice
 
 ---
 📩 Interested in this module or something similar for your Odoo instance? Reach out — contact details on my profile.
+
+You can find this module in odoo app store: https://apps.odoo.com/apps/modules/18.0/purchase_deadline_reminder
