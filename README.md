@@ -40,7 +40,7 @@ Offline-first mobile app for field inspectors, built on top of the Lifting modul
 
 ## Tech Stack
 
-Odoo 18 · Python · FastAPI · XML/QWeb · OWL (JS) · PostgreSQL · AWS (VPC, ECS Fargate, RDS, ALB, Secrets Manager, CloudWatch, SNS) · Terraform · Docker · NGINX · GitHub Actions (OIDC) · Flutter · Dart · SQLite · Streamlit · Arduino C++ · TensorFlow/Keras · scikit-learn
+Odoo · Python · FastAPI · XML/QWeb · OWL (JS) · PostgreSQL · AWS (VPC, ECS Fargate, RDS, ALB, Secrets Manager, CloudWatch, SNS) · Terraform · Docker · NGINX · GitHub Actions (OIDC) · Flutter · Dart · SQLite · Streamlit · Arduino C++ · TensorFlow/Keras · scikit-learn
 
 ## Contact
 
